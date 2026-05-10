@@ -19,6 +19,8 @@ type ContactPayload = {
 const DEFAULT_ALLOWED_ORIGINS = [
   "https://meta-v-services.com",
   "https://www.meta-v-services.com",
+  "http://localhost:8080",
+  "http://localhost:5173",
 ];
 
 const ALLOWED_ORIGINS = (process.env.ALLOWED_ORIGINS || DEFAULT_ALLOWED_ORIGINS.join(","))
