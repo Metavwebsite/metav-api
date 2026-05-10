@@ -320,7 +320,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
       return;
     }
 
-    res.status(200).json({ success: true, id: data?.id || null });
+    res.status(200).json({ ok: true, success: true, id: data?.id || null });
   } catch (error) {
     const messageText = error instanceof Error ? error.message : "Unknown server error";
     res.status(500).json({ error: messageText });
